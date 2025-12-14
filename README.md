@@ -1,6 +1,4 @@
-## A Template for a TypeScript Language Service Plugin
-
-<img src="./docs/screenshot.png">
+## A proof of concept for adding completions based on a special branded TypeScript type. 
 
 This repo has two projects:
 
@@ -43,10 +41,4 @@ TSS_DEBUG=9559 code example
 
 You can then use the launch options in this root project to connect your debugger to the running TSServer in the other window. To see changes, run the command palette "TypeScript: Reload Project" to restart the TSServer for the project.
 
-Make sure that the TypeScript version on that project runs from your `node_modules` and not the version which is embedded in vscode. You can see the logs via the vscode command 'TypeScript: Open TS Server Logs." ( search for 'Loading tsserver-plugin' to see whether it loaded correctly. )
-
-### What Now?
-
-This project has a `debugger` statement inside the completions which will trigger on completions, you can get that running and then you have proven the toolset works and get started building your plugin.
-
-You can read up the docs on [Language Service Plugins in the TypeScript repo wiki](https://github.com/microsoft/TypeScript/wiki/Writing-a-Language-Service-Plugin#overview-writing-a-simple-plugin).
+Make sure that the TypeScript version on that project runs from your `node_modules` and not the version which is embedded in VSCode. You can see the logs via the VSCode command 'TypeScript: Open TS Server Logs." ( search for 'Loading tsserver-plugin' to see whether it loaded correctly. )
